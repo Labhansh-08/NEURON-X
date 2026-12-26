@@ -1,0 +1,68 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE state
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+
+# Simulation products and waveform dumps
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.wlf
+*.vpd
+*.vcd.gz
+*.fst.gz
+sim_build/
+obj_dir/
+work/
+transcript
+vsim.wlf
+*.vvp
+
+# Generated build products
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.d
+
+# Synthesis and FPGA tool outputs
+.Xil/
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.jou
+*.log
+*.str
+*.wdb
+*.bit
+*.mcs
+*.ltx
+*.pdi
+*.rpt
+*.synthesized.v
+*.netlist.v
+
+# Common tool-generated directories
+coverage/
+htmlcov/
+reports/
+results/
